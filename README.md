@@ -21,13 +21,19 @@ Software engineer and founder of **[Egytronic](https://egytronic.pages.dev/)**, 
 
 يوسف خميس، مؤسس Egytronic. بنبني أنظمة إدارة ومواقع وأتمتة ووكلاء ذكاء اصطناعي لأصحاب الأعمال في مصر.
 
+## 👋 About
+
+I'm a software engineer and the founder of **Egytronic**, a digital studio in Egypt. I design and build management systems (ERP, CRM and POS), automations that connect those systems to WhatsApp, AI agents that run inside real workflows, and websites and brand identities.
+
+If no ready-made system fits your business, I build a custom one. Prices are published on the studio site, so you know the budget before the work starts.
+
 ## 🚀 What I build
 
-- 🏢 **Business systems:** ERP, CRM and custom platforms
-- ⚡ **Automation:** WhatsApp integrations for your existing systems
-- 🤖 **AI agents:** agents that run inside real workflows
-- 🌐 **Websites:** landing pages, static sites and full-stack apps
-- 🎨 **Brand identity:** logos and complete visual identities
+- 🏢 **Business systems:** ERP, CRM, POS and custom systems when no ready-made one fits your business
+- ⚡ **Automation:** connecting your existing systems with WhatsApp so repetitive work runs by itself
+- 🤖 **AI agents:** agents that work inside your real workflows, not just a chat box
+- 🌐 **Websites:** landing pages, static sites up to 5 pages, and dynamic sites with a backend
+- 🎨 **Brand identity:** a logo, or a full brand identity from colors to guidelines
 
 ## ⭐ Featured projects
 
