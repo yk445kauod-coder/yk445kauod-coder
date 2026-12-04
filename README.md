@@ -45,6 +45,9 @@ If no ready-made system fits your business, I build a custom one. Prices are pub
 - **[Egytronic](https://github.com/yk445kauod-coder/egytronic-platform)**: the studio site and its operations backend. React and Vite, pre-rendered pages, Cloudflare Workers with D1, and an MCP endpoint for agents.
 - **[webside](https://github.com/yk445kauod-coder/webside)**: a website builder with a block editor, immutable site versions and an owner review panel. Next.js and Supabase.
 - **[Lava-project](https://github.com/yk445kauod-coder/lava-research-assistant)**: a research assistant for microgravity combustion whose answers cite NASA sources. Built for the NASA Space Apps Challenge 2026.
+- **[AI-Powered CMS](https://github.com/yk445kauod-coder/DDS)**: a customizable dynamic display platform with an AI assistant for management. Arabic and English (RTL/LTR), React, TypeScript, Vite and Firebase. [Live demo](https://yk445kauod-coder.github.io/DDS/)
+- **[Azura Cafe](https://github.com/yk445kauod-coder/Azura-web)**: a mobile-first restaurant web app with a TikTok-style menu, an AI assistant and usage tracking. React, Vite, Tailwind and Firebase. [Live demo](https://yk445kauod-coder.github.io/Azura-web/)
+- **[Panda Wok](https://github.com/yk445kauod-coder/panda-wok)**: a cloud-kitchen platform for an Asian kitchen in Alexandria, covering ordering, kitchen operations, CRM, loyalty and analytics. Next.js 16, Supabase and Cloudflare.
 
 ## 🗂️ More projects
 
