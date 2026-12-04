@@ -1,4 +1,12 @@
 <p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66FF,100:6E40C9&height=140&section=header&text=Egytronic&fontColor=ffffff&fontSize=48&animation=fadeIn" alt="Egytronic banner" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1500&color=0A66FF&center=true&vCenter=true&width=620&lines=Software+engineer+%26+founder+of+Egytronic;Business+systems+%7C+ERP+%7C+CRM+%7C+POS;AI+agents+that+run+inside+real+workflows;WhatsApp+automation+for+your+business" alt="Typing intro">
+</p>
+
+<p align="center">
   <a href="https://egytronic.pages.dev/"><img src="https://ik.imagekit.io/fpbwa3np7/edit_and_delte_202604082154.png?updatedAt=1775926356964" alt="Egytronic" width="420"></a>
 </p>
 
@@ -56,6 +64,17 @@ If no ready-made system fits your business, I build a custom one. Prices are pub
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 
+## 📊 GitHub stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=yk445kauod-coder&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" height="170">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yk445kauod-coder&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="170">
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yk445kauod-coder&theme=tokyonight&hide_border=true" alt="Streak">
+</p>
+
 ## 📬 Contact
 
 - 🌍 Studio: [egytronic.pages.dev](https://egytronic.pages.dev/)
@@ -63,3 +82,7 @@ If no ready-made system fits your business, I build a custom one. Prices are pub
 - ✉️ Email: egytronic.official@googlemail.com
 
 <p align="center"><b>تواصل معايا بخصوص أي مشروع، وهرد عليك بالعربي أو الإنجليزي.</b></p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6E40C9,100:0A66FF&height=100&section=footer" alt="footer" width="100%">
+</p>
