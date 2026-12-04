@@ -22,6 +22,7 @@ I design and build management systems (ERP, CRM and POS), automations that conne
 
 ## Featured projects
 
+- **[SmartBoard AI](https://github.com/yk445kauod-coder/smart-board.io)**: an Arabic-first classroom whiteboard where an AI agent writes and draws on the board while the teacher stays in control. React 19, Hono and Neon, in beta. [Live demo](https://smartboard-eg.pages.dev)
 - **[Egytronic](https://github.com/yk445kauod-coder/Egytronic)**: the studio site and its operations backend. React and Vite, pre-rendered pages, Cloudflare Workers with D1, and an MCP endpoint for agents.
 - **[egytronic-pos-cloud](https://github.com/yk445kauod-coder/egytronic-pos-cloud)**: a bilingual (Arabic and English, RTL) multi-tenant cloud POS on Next.js and Supabase, with atomic checkout, realtime stock sync and row-level security. Reports and receipts are not built yet.
 - **[webside](https://github.com/yk445kauod-coder/webside)**: a website builder with a block editor, immutable site versions and an owner review panel. Next.js and Supabase.
