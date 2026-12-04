@@ -24,3 +24,7 @@ Prices are on the site: logo 5,000 · landing 6,000 · static 8,000 · identity 
 ## Contact
 
 [egytronic.pages.dev/contact](https://egytronic.pages.dev/contact/) · Arabic or English
+
+---
+
+Built by [Egytronic](https://egytronic.pages.dev/) — Youssef Khamis Ibrahim
