@@ -46,6 +46,22 @@ If no ready-made system fits your business, I build a custom one. Prices are pub
 - **[webside](https://github.com/yk445kauod-coder/webside)**: a website builder with a block editor, immutable site versions and an owner review panel. Next.js and Supabase.
 - **[Lava-project](https://github.com/yk445kauod-coder/lava-research-assistant)**: a research assistant for microgravity combustion whose answers cite NASA sources. Built for the NASA Space Apps Challenge 2026.
 
+## 🗂️ More projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [tracebook](https://github.com/yk445kauod-coder/tracebook) | Offline-first reading-habit tracker (PWA) with an AI reading coach | TypeScript |
+| [orbital-space-lab](https://github.com/yk445kauod-coder/orbital-space-lab) | IGNIS, a mission-control dashboard for microgravity combustion research. NASA Space Apps Challenge 2026 | TypeScript |
+| [autotronic-builder](https://github.com/yk445kauod-coder/autotronic-builder) | An AI agent that builds web apps and games and lets the user export them | HTML |
+| [aila-pixel-gui](https://github.com/yk445kauod-coder/aila-pixel-gui) | A retro 16-bit pixel-art interface for A.I.L.A, an AI life assistant | TypeScript |
+| [mark-framework](https://github.com/yk445kauod-coder/mark-framework) | A declarative, markdown-first full-stack compiler framework | JavaScript |
+| [pixellab-web](https://github.com/yk445kauod-coder/pixellab-web) | A web-based graphic design editor similar to Pixellab Plus | TypeScript |
+| [tfjs-object-detection-app](https://github.com/yk445kauod-coder/tfjs-object-detection-app) | Real-time object detection in the browser with TensorFlow.js and COCO-SSD | TypeScript |
+| [hakawy](https://github.com/yk445kauod-coder/hakawy) | Egyptian stories app | TypeScript |
+| [yousef-portfolio](https://github.com/yk445kauod-coder/yousef-portfolio) | Terminal-style single-page portfolio with interactive Three.js visuals | TypeScript |
+| [overload-js](https://github.com/yk445kauod-coder/overload-js) | A small JavaScript library with a built dist, examples and docs | JavaScript |
+| [egytronic-website](https://github.com/yk445kauod-coder/egytronic-website) | Egytronic company website in static HTML, CSS and JavaScript, no build tools | HTML |
+
 ## 🧰 Tech I use
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
