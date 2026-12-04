@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://egytronic.pages.dev/"><img src="https://ik.imagekit.io/fpbwa3np7/edit_and_delte_202604082154.png?updatedAt=1775926356964" alt="Egytronic" width="420"></a>
+</p>
+
 # Youssef Khamis Ibrahim · Egytronic
 
 I'm the founder of **[Egytronic](https://egytronic.pages.dev/)**, a digital studio in Egypt that builds systems, automations, AI agents, websites and brand identities for businesses.
