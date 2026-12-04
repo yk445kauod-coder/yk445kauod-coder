@@ -1,30 +1,51 @@
-# Yousef Khamis · Egytronic
+# Youssef Khamis Ibrahim · Egytronic
 
-I build software in Egypt and publish the prices for it. Arabic first, English mirror.
+I'm the founder of **[Egytronic](https://egytronic.pages.dev/)**, a digital studio in Egypt that builds systems, automations, AI agents, websites and brand identities for businesses.
 
-**Studio:** [egytronic.pages.dev](https://egytronic.pages.dev) — sites, management systems, brand identities.
-Prices are on the site: logo 5,000 · landing 6,000 · static 8,000 · identity 10,000 · dynamic from 18,000 EGP.
+يوسف خميس، مؤسس Egytronic. بنبني أنظمة إدارة ومواقع وأتمتة وهوية بصرية لأصحاب الأعمال في مصر.
 
-## What I actually work on
+## About
 
-| Project | What it is | Built with |
-|---|---|---|
-| **[Egytronic](https://github.com/yk445kauod-coder/Egytronic)** | The studio site and its operations backend — 30 pre-rendered pages, a Worker + D1 API, an MCP endpoint for agents | React 19 · Vite SSG · Cloudflare Pages/Workers/D1 |
-| [Kauod-hotel](https://github.com/yk445kauod-coder/Kauod-hotel) | Hotel front desk: rooms, stays, invoices | HTML · JS |
-| [panda-wok](https://github.com/yk445kauod-coder/panda-wok) | Restaurant site with ordering | TypeScript |
-| [webside-templates](https://github.com/yk445kauod-coder/webside-templates) | Starting points I reuse across client sites | TypeScript |
+I design and build management systems (ERP, CRM and POS), automations that connect those systems to WhatsApp, AI agents that run inside real workflows, and websites and brand identities. If no ready-made system fits, I build a custom one. Prices are published on the studio site, so you know the budget before the work starts.
 
-## How I work
+## Services
 
-- **Static first.** Content is HTML on the first byte; JavaScript is for motion, not for rendering.
-- **Prices before work.** A published price and a written scope, then the build.
-- **The client owns the code** after delivery, with an operations guide.
-- **No invented claims.** No fake reviews, no imaginary team size, no borrowed logos.
+- **Systems:** ERP, CRM, POS, and custom systems when no ready-made one fits
+- **Automation:** connecting your systems with WhatsApp
+- **AI agents:** agents that work inside your workflows
+- **Websites:** landing pages, static sites up to 5 pages, and dynamic sites with a backend
+- **Brand:** a logo, or a full brand identity
+
+## Featured projects
+
+- **[Egytronic](https://github.com/yk445kauod-coder/Egytronic)**: the studio site and its operations backend. React and Vite, pre-rendered pages, Cloudflare Workers with D1, and an MCP endpoint for agents.
+- **[egytronic-pos-cloud](https://github.com/yk445kauod-coder/egytronic-pos-cloud)**: a bilingual (Arabic and English, RTL) multi-tenant cloud POS on Next.js and Supabase, with atomic checkout, realtime stock sync and row-level security. Reports and receipts are not built yet.
+- **[webside](https://github.com/yk445kauod-coder/webside)**: a website builder with a block editor, immutable site versions and an owner review panel. Next.js and Supabase.
+- **[chat-abb](https://github.com/yk445kauod-coder/chat-abb)**: a WhatsApp daily-report SaaS in Egyptian Arabic. It connects WhatsApp once and summarises your chats each day.
+- **[origami-ai](https://github.com/yk445kauod-coder/origami-ai)**: a mobile-first café and restaurant app with a menu, a video reels hub and an AI barista chat. React, Vite, Tailwind CSS and Firebase.
+- **[Lava-project](https://github.com/yk445kauod-coder/Lava-project)**: a research assistant for microgravity combustion whose answers cite NASA sources. Built for the NASA Space Apps Challenge 2026.
+- **[yui-library](https://github.com/yk445kauod-coder/yui-library)**: a UI component library for React and vanilla JavaScript, with light and dark themes. MIT licensed.
+
+## Tech I use
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 
 ## Contact
 
-[egytronic.pages.dev/contact](https://egytronic.pages.dev/contact/) · Arabic or English
+- Studio: [egytronic.pages.dev](https://egytronic.pages.dev/)
+- Contact page (Arabic or English): [egytronic.pages.dev/contact](https://egytronic.pages.dev/contact/)
+- Email: egytronic.official@googlemail.com
 
 ---
 
-Built by [Egytronic](https://egytronic.pages.dev/) — Youssef Khamis Ibrahim
+تواصل معايا عن أي مشروع، وأرد عليك بالعربي أو الإنجليزي.
