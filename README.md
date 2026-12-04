@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1200&color=FF6A00&background=000000&center=true&vCenter=true&width=700&height=90&separator=%7C&lines=%24+whoami+%E2%86%92+Youssef+Khamis+%E2%80%94+Founder+of+Egytronic%7C%24+build+--systems+ERP+CRM+POS%7C%24+deploy+--ai-agents+--whatsapp-automation%7C%24+status+%E2%86%92+open+for+projects" alt="Terminal intro">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1200&color=FF6A00&background=000000&center=true&vCenter=true&width=700&height=90&separator=%7C&lines=%24+whoami+%E2%86%92+Youssef+Khamis+%E2%80%94+Founder+of+Egytronic%7C%24+build+--systems+ERP+CRM+POS%7C%24+deploy+--ai-agents+--automation%7C%24+status+%E2%86%92+open+for+projects" alt="Terminal intro">
 </p>
 
 <p align="center">
@@ -21,20 +21,20 @@
 
 # Youssef Khamis Ibrahim · Founder, Egytronic
 
-Software engineer and founder of **[Egytronic](https://egytronic.pages.dev/)**, a digital studio in Egypt. I build business systems, WhatsApp automations, AI agents, websites and brand identities, with published prices so the budget is clear before work starts.
+Software engineer and founder of **[Egytronic](https://egytronic.pages.dev/)**, a digital studio in Egypt. I build business systems, automations, AI agents, websites and brand identities, with published prices so the budget is clear before work starts.
 
 يوسف خميس، مؤسس Egytronic. بنبني أنظمة إدارة ومواقع وأتمتة ووكلاء ذكاء اصطناعي لأصحاب الأعمال في مصر.
 
 ## 👋 About
 
-I'm a software engineer and the founder of **Egytronic**, a digital studio in Egypt. I design and build management systems (ERP, CRM and POS), automations that connect those systems to WhatsApp, AI agents that run inside real workflows, and websites and brand identities.
+I'm a software engineer and the founder of **Egytronic**, a digital studio in Egypt. I design and build management systems (ERP, CRM and POS), automations that connect those systems, AI agents that run inside real workflows, and websites and brand identities.
 
 If no ready-made system fits your business, I build a custom one. Prices are published on the studio site, so you know the budget before the work starts.
 
 ## 🚀 What I build
 
 - 🏢 **Business systems:** ERP, CRM, POS and custom systems when no ready-made one fits your business
-- ⚡ **Automation:** connecting your existing systems with WhatsApp so repetitive work runs by itself
+- ⚡ **Automation:** connecting your existing systems so repetitive work runs by itself
 - 🤖 **AI agents:** agents that work inside your real workflows, not just a chat box
 - 🌐 **Websites:** landing pages, static sites up to 5 pages, and dynamic sites with a backend
 - 🎨 **Brand identity:** a logo, or a full brand identity from colors to guidelines
