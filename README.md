@@ -81,7 +81,6 @@ If no ready-made system fits your business, I build a custom one. Prices are pub
 - 💬 Contact (Arabic or English): [egytronic.pages.dev/contact](https://egytronic.pages.dev/contact/)
 - ✉️ Email: egytronic.official@googlemail.com
 
-<p align="center"><b>تواصل معايا بخصوص أي مشروع، وهرد عليك بالعربي أو الإنجليزي.</b></p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6E40C9,100:0A66FF&height=100&section=footer" alt="footer" width="100%">
