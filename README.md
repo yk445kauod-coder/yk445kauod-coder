@@ -1,9 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66FF,100:6E40C9&height=140&section=header&text=Egytronic&fontColor=ffffff&fontSize=48&animation=fadeIn" alt="Egytronic banner" width="100%">
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1500&color=0A66FF&center=true&vCenter=true&width=620&lines=Software+engineer+%26+founder+of+Egytronic;Business+systems+%7C+ERP+%7C+CRM+%7C+POS;AI+agents+that+run+inside+real+workflows;WhatsApp+automation+for+your+business" alt="Typing intro">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1200&color=FF6A00&background=000000&center=true&vCenter=true&width=700&height=90&separator=%7C&lines=%24+whoami+%E2%86%92+Youssef+Khamis+%E2%80%94+Founder+of+Egytronic%7C%24+build+--systems+ERP+CRM+POS%7C%24+deploy+--ai-agents+--whatsapp-automation%7C%24+status+%E2%86%92+open+for+projects" alt="Terminal intro">
 </p>
 
 <p align="center">
@@ -11,15 +7,15 @@
 </p>
 
 <p align="center">
-  <a href="https://egytronic.pages.dev/"><img src="https://img.shields.io/badge/Studio-egytronic.pages.dev-0A66FF?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Studio"></a>
-  <a href="https://egytronic.pages.dev/contact/"><img src="https://img.shields.io/badge/Hire_me-Open_for_projects-2EA043?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Open for projects"></a>
-  <a href="mailto:egytronic.official@googlemail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://egytronic.pages.dev/"><img src="https://img.shields.io/badge/Studio-egytronic.pages.dev-FF6A00?style=for-the-badge&logo=cloudflarepages&logoColor=white&labelColor=000000" alt="Studio"></a>
+  <a href="https://egytronic.pages.dev/contact/"><img src="https://img.shields.io/badge/Hire_me-Open_for_projects-FF6A00?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Open for projects"></a>
+  <a href="mailto:egytronic.official@googlemail.com"><img src="https://img.shields.io/badge/Email-Contact-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Based_in-Egypt-C8102E?style=flat-square" alt="Egypt">
-  <img src="https://img.shields.io/badge/Languages-Arabic_%7C_English-6E40C9?style=flat-square" alt="Arabic and English">
-  <img src="https://img.shields.io/badge/Focus-AI_agents_%26_business_systems-0A66FF?style=flat-square" alt="Focus">
+  <img src="https://img.shields.io/badge/Based_in-Egypt-FF6A00?style=flat-square" alt="Egypt">
+  <img src="https://img.shields.io/badge/Languages-Arabic_%7C_English-000000?style=flat-square" alt="Arabic and English">
+  <img src="https://img.shields.io/badge/Focus-AI_agents_%26_business_systems-FF6A00?style=flat-square" alt="Focus">
   <img src="https://img.shields.io/github/followers/yk445kauod-coder?style=flat-square&logo=github&label=Followers" alt="Followers">
 </p>
 
@@ -67,12 +63,12 @@ If no ready-made system fits your business, I build a custom one. Prices are pub
 ## 📊 GitHub stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yk445kauod-coder&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" height="170">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yk445kauod-coder&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="170">
+  <img src="https://github-readme-stats.vercel.app/api?username=yk445kauod-coder&show_icons=true&bg_color=000000&title_color=FF6A00&text_color=FFFFFF&icon_color=FF6A00&hide_border=true&count_private=true" alt="GitHub stats" height="170">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yk445kauod-coder&layout=compact&bg_color=000000&title_color=FF6A00&text_color=FFFFFF&hide_border=true" alt="Top languages" height="170">
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yk445kauod-coder&theme=tokyonight&hide_border=true" alt="Streak">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yk445kauod-coder&background=000000&ring=FF6A00&fire=FF6A00&currStreakLabel=FF6A00&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=FFFFFF&border=FF6A00" alt="Streak">
 </p>
 
 ## 📬 Contact
@@ -82,6 +78,3 @@ If no ready-made system fits your business, I build a custom one. Prices are pub
 - ✉️ Email: egytronic.official@googlemail.com
 
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6E40C9,100:0A66FF&height=100&section=footer" alt="footer" width="100%">
-</p>
