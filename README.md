@@ -25,8 +25,6 @@ I design and build management systems (ERP, CRM and POS), automations that conne
 - **[Egytronic](https://github.com/yk445kauod-coder/Egytronic)**: the studio site and its operations backend. React and Vite, pre-rendered pages, Cloudflare Workers with D1, and an MCP endpoint for agents.
 - **[egytronic-pos-cloud](https://github.com/yk445kauod-coder/egytronic-pos-cloud)**: a bilingual (Arabic and English, RTL) multi-tenant cloud POS on Next.js and Supabase, with atomic checkout, realtime stock sync and row-level security. Reports and receipts are not built yet.
 - **[webside](https://github.com/yk445kauod-coder/webside)**: a website builder with a block editor, immutable site versions and an owner review panel. Next.js and Supabase.
-- **[chat-abb](https://github.com/yk445kauod-coder/chat-abb)**: a WhatsApp daily-report SaaS in Egyptian Arabic. It connects WhatsApp once and summarises your chats each day.
-- **[origami-ai](https://github.com/yk445kauod-coder/origami-ai)**: a mobile-first café and restaurant app with a menu, a video reels hub and an AI barista chat. React, Vite, Tailwind CSS and Firebase.
 - **[Lava-project](https://github.com/yk445kauod-coder/Lava-project)**: a research assistant for microgravity combustion whose answers cite NASA sources. Built for the NASA Space Apps Challenge 2026.
 - **[yui-library](https://github.com/yk445kauod-coder/yui-library)**: a UI component library for React and vanilla JavaScript, with light and dark themes. MIT licensed.
 
