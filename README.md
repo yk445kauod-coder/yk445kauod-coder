@@ -27,43 +27,53 @@ Software engineer and founder of **[Egytronic](https://egytronic.pages.dev/)**, 
 
 ## 👋 About
 
-I'm a software engineer and the founder of **Egytronic**, a digital studio in Egypt. I design and build management systems (ERP, CRM and POS), automations that connect those systems, AI agents that run inside real workflows, and websites and brand identities.
+I design and build management systems (ERP, CRM and POS), automations that connect them, AI agents that run inside real workflows, and websites and brand identities. If no ready-made system fits, I build a custom one.
 
-If no ready-made system fits your business, I build a custom one. Prices are published on the studio site, so you know the budget before the work starts.
+Most of my public work is Arabic-first: right-to-left interfaces, Egyptian Arabic copy and tooling that works offline on modest hardware.
 
 ## 🚀 What I build
 
-- 🏢 **Business systems:** ERP, CRM, POS and custom systems when no ready-made one fits your business
-- ⚡ **Automation:** connecting your existing systems so repetitive work runs by itself
-- 🤖 **AI agents:** agents that work inside your real workflows, not just a chat box
-- 🌐 **Websites:** landing pages, static sites up to 5 pages, and dynamic sites with a backend
-- 🎨 **Brand identity:** a logo, or a full brand identity from colors to guidelines
+- 🏢 **Business systems:** ERP, CRM, POS and custom systems
+- ⚡ **Automation:** connecting existing systems so repetitive work runs by itself
+- 🤖 **AI agents:** agents that work inside real workflows, not just a chat box
+- 🌐 **Websites:** landing pages, static sites and dynamic sites with a backend
+- 🎨 **Brand identity:** from a logo to a full identity with guidelines
 
 ## ⭐ Featured projects
 
-- **[SmartBoard AI](https://github.com/yk445kauod-coder/smart-board.io)**: an Arabic-first classroom whiteboard where an AI agent writes and draws on the board while the teacher stays in control. React 19, Hono and Neon, in beta. [Live demo](https://smartboard-eg.pages.dev)
-- **[Egytronic](https://github.com/yk445kauod-coder/egytronic-platform)**: the studio site and its operations backend. React and Vite, pre-rendered pages, Cloudflare Workers with D1, and an MCP endpoint for agents.
-- **[webside](https://github.com/yk445kauod-coder/webside)**: a website builder with a block editor, immutable site versions and an owner review panel. Next.js and Supabase.
-- **[Lava-project](https://github.com/yk445kauod-coder/lava-research-assistant)**: a research assistant for microgravity combustion whose answers cite NASA sources. Built for the NASA Space Apps Challenge 2026.
-- **[AI-Powered CMS](https://github.com/yk445kauod-coder/DDS)**: a customizable dynamic display platform with an AI assistant for management. Arabic and English (RTL/LTR), React, TypeScript, Vite and Firebase. [Live demo](https://yk445kauod-coder.github.io/DDS/)
-- **[Azura Cafe](https://github.com/yk445kauod-coder/Azura-web)**: a mobile-first restaurant web app with a TikTok-style menu, an AI assistant and usage tracking. React, Vite, Tailwind and Firebase. [Live demo](https://yk445kauod-coder.github.io/Azura-web/)
-- **[Panda Wok](https://github.com/yk445kauod-coder/panda-wok)**: a cloud-kitchen platform for an Asian kitchen in Alexandria, covering ordering, kitchen operations, CRM, loyalty and analytics. Next.js 16, Supabase and Cloudflare.
+**[CharCoal](https://github.com/yk445kauod-coder/charcoal-lang)** — an Arabic-first programming language: Rust bytecode VM, tracing GC, IDE, LSP/DAP server and a browser playground. Around 68k lines of Rust, with a test suite and CI.
+
+**[gasBase](https://github.com/yk445kauod-coder/gasbase)** — a backend on your own Google Drive: tables, auth, row-level security, storage, REST and MCP, with a Firebase-style console. No server bill.
+
+**[WebSide](https://github.com/yk445kauod-coder/webside)** — a website builder with a block editor, immutable site versions and an owner review panel. Next.js and Supabase with row-level security, deployed to Cloudflare.
+
+**[awesome-readme](https://github.com/yk445kauod-coder/awesome-readme)** — README tooling your coding agent can trust: scan, write, verify and score READMEs, and add motion demos.
+
+**[wowdgits](https://github.com/yk445kauod-coder/wowdgits)** — 200+ copy-paste web widgets, 200+ design systems and a gallery of landing pages. No build step. [Live](https://wowdgits.pages.dev)
+
+**[SmartBoard AI](https://github.com/yk445kauod-coder/smart-board.io)** — an Arabic-first classroom whiteboard where an AI agent writes and draws while the teacher stays in control. React 19, Hono and Neon, in beta. [Live demo](https://smartboard-eg.pages.dev)
 
 ## 🗂️ More projects
 
 | Project | What it is | Stack |
 |---|---|---|
-| [tracebook](https://github.com/yk445kauod-coder/tracebook) | Offline-first reading-habit tracker (PWA) with an AI reading coach | TypeScript |
-| [orbital-space-lab](https://github.com/yk445kauod-coder/orbital-space-lab) | IGNIS, a mission-control dashboard for microgravity combustion research. NASA Space Apps Challenge 2026 | TypeScript |
-| [autotronic-builder](https://github.com/yk445kauod-coder/autotronic-builder) | An AI agent that builds web apps and games and lets the user export them | HTML |
-| [aila-pixel-gui](https://github.com/yk445kauod-coder/aila-pixel-gui) | A retro 16-bit pixel-art interface for A.I.L.A, an AI life assistant | TypeScript |
-| [mark-framework](https://github.com/yk445kauod-coder/mark-framework) | A declarative, markdown-first full-stack compiler framework | JavaScript |
-| [pixellab-web](https://github.com/yk445kauod-coder/pixellab-web) | A web-based graphic design editor similar to Pixellab Plus | TypeScript |
-| [tfjs-object-detection-app](https://github.com/yk445kauod-coder/tfjs-object-detection-app) | Real-time object detection in the browser with TensorFlow.js and COCO-SSD | TypeScript |
-| [hakawy](https://github.com/yk445kauod-coder/hakawy) | Egyptian stories app | TypeScript |
-| [yousef-portfolio](https://github.com/yk445kauod-coder/yousef-portfolio) | Terminal-style single-page portfolio with interactive Three.js visuals | TypeScript |
-| [overload-js](https://github.com/yk445kauod-coder/overload-js) | A small JavaScript library with a built dist, examples and docs | JavaScript |
-| [egytronic-website](https://github.com/yk445kauod-coder/egytronic-website) | Egytronic company website in static HTML, CSS and JavaScript, no build tools | HTML |
+| [panda-wok](https://github.com/yk445kauod-coder/panda-wok) | Cloud-kitchen platform: ordering, kitchen operations, CRM, loyalty and analytics | Next.js, Supabase, Cloudflare |
+| [DDS](https://github.com/yk445kauod-coder/DDS) | Dynamic Display System: bilingual digital-signage and content platform with an AI assistant | React, TypeScript, Firebase |
+| [egytronic-pos](https://github.com/yk445kauod-coder/egytronic-pos) | Bilingual point-of-sale for small businesses | JavaScript, RTL |
+| [egytronic-pos-cloud](https://github.com/yk445kauod-coder/egytronic-pos-cloud) | Multi-tenant cloud POS with atomic checkout and row-level security (early) | Next.js, Supabase |
+| [lava-research-assistant](https://github.com/yk445kauod-coder/lava-research-assistant) | Research assistant for microgravity combustion, grounded in NASA sources | TypeScript |
+| [orbital-space-lab](https://github.com/yk445kauod-coder/orbital-space-lab) | IGNIS mission-control dashboard, NASA Space Apps 2026 | TypeScript |
+| [names-network-manager](https://github.com/yk445kauod-coder/names-network-manager) | Network access and management for LAN and lab environments | Go |
+| [tracebook](https://github.com/yk445kauod-coder/tracebook) | Offline-first reading-habit tracker with an AI reading coach | TypeScript, PWA |
+| [pixellab-web](https://github.com/yk445kauod-coder/pixellab-web) | Web-based graphic design editor | React, TypeScript |
+| [aila-pixel-gui](https://github.com/yk445kauod-coder/aila-pixel-gui) | Retro 16-bit pixel-art interface for an AI assistant | React, Tailwind |
+| [hakawy](https://github.com/yk445kauod-coder/hakawy) | Egyptian folktales reading app | React, Firebase |
+| [autotronic-builder](https://github.com/yk445kauod-coder/autotronic-builder) | Visual automation platform with workflows, webhooks and MCP connections | Node.js, Express |
+| [alertjs](https://github.com/yk445kauod-coder/alertjs) | Dependency-free alert, confirm and toast library | JavaScript |
+| [yousef-portfolio](https://github.com/yk445kauod-coder/yousef-portfolio) | Terminal-style single-page portfolio with Three.js visuals | React, Three.js |
+| [egytronic-website](https://github.com/yk445kauod-coder/egytronic-website) | The studio's static site | HTML, CSS |
+
+Smaller or experimental work: [mark-framework](https://github.com/yk445kauod-coder/mark-framework) (markdown-to-React compiler, experimental), [htmly](https://github.com/yk445kauod-coder/htmly) (custom-element experiment), [yui-library](https://github.com/yk445kauod-coder/yui-library) (early UI kit), [overload-js](https://github.com/yk445kauod-coder/overload-js) (load-testing library), [quotes-app](https://github.com/yk445kauod-coder/quotes-app) (demo).
 
 ## 🧰 Tech I use
 
@@ -76,18 +86,15 @@ If no ready-made system fits your business, I build a custom one. Prices are pub
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
 ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 
 ## 📊 GitHub stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yk445kauod-coder&show_icons=true&bg_color=000000&title_color=FF6A00&text_color=FFFFFF&icon_color=FF6A00&hide_border=true&count_private=true" alt="GitHub stats" height="170">
+  <img src="https://github-readme-stats.vercel.app/api?username=yk445kauod-coder&show_icons=true&bg_color=000000&title_color=FF6A00&text_color=FFFFFF&hide_border=true&count_private=true" alt="GitHub stats" height="170">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yk445kauod-coder&layout=compact&bg_color=000000&title_color=FF6A00&text_color=FFFFFF&hide_border=true" alt="Top languages" height="170">
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yk445kauod-coder&background=000000&ring=FF6A00&fire=FF6A00&currStreakLabel=FF6A00&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=FFFFFF&border=FF6A00" alt="Streak">
 </p>
 
 ## 📬 Contact
@@ -95,5 +102,3 @@ If no ready-made system fits your business, I build a custom one. Prices are pub
 - 🌍 Studio: [egytronic.pages.dev](https://egytronic.pages.dev/)
 - 💬 Contact (Arabic or English): [egytronic.pages.dev/contact](https://egytronic.pages.dev/contact/)
 - ✉️ Email: egytronic.official@googlemail.com
-
-
