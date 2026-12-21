@@ -29,7 +29,7 @@ Software engineer and founder of **[Egytronic](https://egytronic.pages.dev/)**, 
 
 I design and build management systems (ERP, CRM and POS), automations that connect them, AI agents that run inside real workflows, and websites and brand identities. If no ready-made system fits, I build a custom one.
 
-Most of my public work is Arabic-first: right-to-left interfaces, Egyptian Arabic copy and tooling that works offline on modest hardware.
+Much of my public work ships Arabic and English together: right-to-left interfaces, Egyptian Arabic copy, and tooling that runs offline on modest hardware.
 
 ## 🚀 What I build
 
@@ -41,7 +41,7 @@ Most of my public work is Arabic-first: right-to-left interfaces, Egyptian Arabi
 
 ## ⭐ Featured projects
 
-**[CharCoal](https://github.com/yk445kauod-coder/charcoal-lang)** — an Arabic-first programming language: Rust bytecode VM, tracing GC, IDE, LSP/DAP server and a browser playground. Around 68k lines of Rust, with a test suite and CI.
+**[Cortex](https://github.com/yk445kauod-coder/cortex)** — a general-purpose programming language with a Rust bytecode VM, tracing GC, desktop IDE, LSP/DAP server and a browser playground. Arabic and English source. Around 68k lines of Rust, with a test suite and CI.
 
 **[gasBase](https://github.com/yk445kauod-coder/gasbase)** — a backend on your own Google Drive: tables, auth, row-level security, storage, REST and MCP, with a Firebase-style console. No server bill.
 
@@ -70,6 +70,7 @@ Most of my public work is Arabic-first: right-to-left interfaces, Egyptian Arabi
 | [hakawy](https://github.com/yk445kauod-coder/hakawy) | Egyptian folktales reading app | React, Firebase |
 | [autotronic-builder](https://github.com/yk445kauod-coder/autotronic-builder) | Visual automation platform with workflows, webhooks and MCP connections | Node.js, Express |
 | [alertjs](https://github.com/yk445kauod-coder/alertjs) | Dependency-free alert, confirm and toast library | JavaScript |
+| [skillstopia](https://github.com/yk445kauod-coder/skillstopia) | Bilingual skills library with server-graded assessments and verifiable certificates | Node.js, no dependencies |
 | [yousef-portfolio](https://github.com/yk445kauod-coder/yousef-portfolio) | Terminal-style single-page portfolio with Three.js visuals | React, Three.js |
 | [egytronic-website](https://github.com/yk445kauod-coder/egytronic-website) | The studio's static site | HTML, CSS |
 
