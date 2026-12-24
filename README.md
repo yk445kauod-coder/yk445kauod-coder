@@ -41,7 +41,7 @@ Much of my public work ships Arabic and English together: right-to-left interfac
 
 ## ⭐ Featured projects
 
-**[Cortex](https://github.com/yk445kauod-coder/cortex)** — a general-purpose programming language with a Rust bytecode VM, tracing GC, desktop IDE, LSP/DAP server and a browser playground. Arabic and English source. Around 68k lines of Rust, with a test suite and CI.
+**[Cortex](https://github.com/yk445kauod-coder/cortex)** — a general-purpose programming language with a Rust bytecode VM, tracing GC, desktop IDE, LSP/DAP server and a browser playground. Arabic and English source. Around 72k lines of Rust, with a test suite and CI. [Demo reel](https://github.com/yk445kauod-coder/cortex/releases/download/demo-v1/cortex-demo-1080p.mp4) &middot; [Playground](https://yk445kauod-coder.github.io/cortex/playground/).
 
 **[gasBase](https://github.com/yk445kauod-coder/gasbase)** — a backend on your own Google Drive: tables, auth, row-level security, storage, REST and MCP, with a Firebase-style console. No server bill.
 
