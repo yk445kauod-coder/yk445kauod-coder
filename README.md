@@ -63,7 +63,6 @@ Much of my public work ships Arabic and English together: right-to-left interfac
 | [egytronic-pos-cloud](https://github.com/yk445kauod-coder/egytronic-pos-cloud) | Multi-tenant cloud POS with atomic checkout and row-level security (early) | Next.js, Supabase |
 | [lava-research-assistant](https://github.com/yk445kauod-coder/lava-research-assistant) | Research assistant for microgravity combustion, grounded in NASA sources | TypeScript |
 | [orbital-space-lab](https://github.com/yk445kauod-coder/orbital-space-lab) | IGNIS mission-control dashboard, NASA Space Apps 2026 | TypeScript |
-| [names-network-manager](https://github.com/yk445kauod-coder/names-network-manager) | Network access and management for LAN and lab environments | Go |
 | [tracebook](https://github.com/yk445kauod-coder/tracebook) | Offline-first reading-habit tracker with an AI reading coach | TypeScript, PWA |
 | [pixellab-web](https://github.com/yk445kauod-coder/pixellab-web) | Web-based graphic design editor | React, TypeScript |
 | [aila-pixel-gui](https://github.com/yk445kauod-coder/aila-pixel-gui) | Retro 16-bit pixel-art interface for an AI assistant | React, Tailwind |
@@ -74,7 +73,7 @@ Much of my public work ships Arabic and English together: right-to-left interfac
 | [yousef-portfolio](https://github.com/yk445kauod-coder/yousef-portfolio) | Terminal-style single-page portfolio with Three.js visuals | React, Three.js |
 | [egytronic-website](https://github.com/yk445kauod-coder/egytronic-website) | The studio's static site | HTML, CSS |
 
-Smaller or experimental work: [mark-framework](https://github.com/yk445kauod-coder/mark-framework) (markdown-to-React compiler, experimental), [htmly](https://github.com/yk445kauod-coder/htmly) (custom-element experiment), [yui-library](https://github.com/yk445kauod-coder/yui-library) (early UI kit), [overload-js](https://github.com/yk445kauod-coder/overload-js) (load-testing library), [quotes-app](https://github.com/yk445kauod-coder/quotes-app) (demo).
+Smaller or experimental work: [mark-framework](https://github.com/yk445kauod-coder/mark-framework) (markdown-to-React compiler, experimental), [yui-library](https://github.com/yk445kauod-coder/yui-library) (early UI kit), [overload-js](https://github.com/yk445kauod-coder/overload-js) (load-testing library), [quotes-app](https://github.com/yk445kauod-coder/quotes-app) (demo).
 
 ## 🧰 Tech I use
 
