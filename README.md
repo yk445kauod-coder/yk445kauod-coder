@@ -69,11 +69,13 @@ Much of my public work ships Arabic and English together: right-to-left interfac
 | [hakawy](https://github.com/yk445kauod-coder/hakawy) | Egyptian folktales reading app | React, Firebase |
 | [autotronic-builder](https://github.com/yk445kauod-coder/autotronic-builder) | Visual automation platform with workflows, webhooks and MCP connections | Node.js, Express |
 | [alertjs](https://github.com/yk445kauod-coder/alertjs) | Dependency-free alert, confirm and toast library | JavaScript |
+| [yui-library](https://github.com/yk445kauod-coder/yui-library) | 59 UI components in plain HTML and CSS: tabs, menus, dialogs and toasts that work, with copyable markup | HTML, CSS, JavaScript |
+| [overload-js](https://github.com/yk445kauod-coder/overload-js) | Load, browser, agent and baseline security testing with SLO gates and JSON/JUnit reports | Node.js |
 | [skillstopia](https://github.com/yk445kauod-coder/skillstopia) | Bilingual skills library with server-graded assessments and verifiable certificates | Node.js, no dependencies |
 | [yousef-portfolio](https://github.com/yk445kauod-coder/yousef-portfolio) | Terminal-style single-page portfolio with Three.js visuals | React, Three.js |
 | [egytronic-website](https://github.com/yk445kauod-coder/egytronic-website) | The studio's static site | HTML, CSS |
 
-Smaller or experimental work: [mark-framework](https://github.com/yk445kauod-coder/mark-framework) (markdown-to-React compiler, experimental), [yui-library](https://github.com/yk445kauod-coder/yui-library) (early UI kit), [overload-js](https://github.com/yk445kauod-coder/overload-js) (load-testing library), [quotes-app](https://github.com/yk445kauod-coder/quotes-app) (demo).
+Smaller or experimental work: [mark-framework](https://github.com/yk445kauod-coder/mark-framework) (markdown-to-React compiler, experimental), [yui-library](https://github.com/yk445kauod-coder/yui-library) (59 UI components that actually behave), [overload-js](https://github.com/yk445kauod-coder/overload-js) (load, browser and baseline security testing), [quotes-app](https://github.com/yk445kauod-coder/quotes-app) (demo).
 
 ## 🧰 Tech I use
 
